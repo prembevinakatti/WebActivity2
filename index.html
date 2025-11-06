@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Online Registration Form</h2>
+
+    <form id="regForm" action="submit.php" method="POST" enctype="multipart/form-data">
+
+      <!-- Personal Information -->
+      <h3>Personal Information</h3>
+
+      <div class="form-group">
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="form-group">
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required />
+      </div>
+
+      <div class="form-group">
+        <label>Gender:</label>
+        <div>
+          <label><input type="radio" name="gender" value="Male" required /> Male</label>
+          <label><input type="radio" name="gender" value="Female" /> Female</label>
+          <label><input type="radio" name="gender" value="Other" /> Other</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Email:</label>
+        <input type="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label>Phone:</label>
+        <input type="tel" name="phone" pattern="[0-9]{10}" required />
+      </div>
+
+      <div class="form-group">
+        <label>Alternate Phone:</label>
+        <input type="tel" name="alt_phone" />
+      </div>
+
+      <div class="form-group">
+        <label>Nationality:</label>
+        <input type="text" name="nationality" />
+      </div>
+
+      <div class="form-group">
+        <label>Address:</label>
+        <textarea name="address" rows="2"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>City:</label>
+        <input type="text" name="city" />
+      </div>
+
+      <div class="form-group">
+        <label>State/Province:</label>
+        <input type="text" name="state" />
+      </div>
+
+      <div class="form-group">
+        <label>Postal Code:</label>
+        <input type="text" name="postalcode" maxlength="6" />
+      </div>
+
+      <div class="form-group">
+        <label>Country:</label>
+        <input type="text" name="country" />
+      </div>
+
+      <!-- Education -->
+      <h3>Educational Details</h3>
+
+      <div class="form-group">
+        <label>Highest Qualification:</label>
+        <input type="text" name="qualification" />
+      </div>
+
+      <div class="form-group">
+        <label>Institution Name:</label>
+        <input type="text" name="institution" />
+      </div>
+
+      <div class="form-group">
+        <label>Year of Graduation:</label>
+        <input type="number" name="graduation_year" min="1900" max="2099" />
+      </div>
+
+      <div class="form-group">
+        <label>Field of Study:</label>
+        <input type="text" name="field" />
+      </div>
+
+      <!-- Course -->
+      <h3>Course Details</h3>
+
+      <div class="form-group">
+        <label>Select Course:</label>
+        <select name="course" required>
+          <option value="">-- Select Course --</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Blockchain">Blockchain</option>
+          <option value="AI & ML">AI & ML</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Mode of Study:</label>
+        <select name="mode" required>
+          <option value="">-- Select Mode --</option>
+          <option value="Online">Online</option>
+          <option value="On-Campus">On-Campus</option>
+          <option value="Hybrid">Hybrid</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Start Date Preference:</label>
+        <input type="date" name="start_date" />
+      </div>
+
+      <!-- Additional Info -->
+      <h3>Additional Information</h3>
+
+      <div class="form-group">
+        <label>Work Experience (Years):</label>
+        <input type="number" name="experience" min="0" />
+      </div>
+
+      <div class="form-group">
+        <label>Current Employer:</label>
+        <input type="text" name="employer" />
+      </div>
+
+      <div class="form-group">
+        <label>Position/Title:</label>
+        <input type="text" name="position" />
+      </div>
+
+      <div class="form-group">
+        <label>Skills:</label>
+        <textarea name="skills" rows="3"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Why do you want to join this course?</label>
+        <textarea name="reason" rows="3"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>How did you hear about us?</label>
+        <select name="referral">
+          <option value="">-- Select Option --</option>
+          <option value="Friend">Friend</option>
+          <option value="Social Media">Social Media</option>
+          <option value="Advertisement">Advertisement</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <!-- Preferences -->
+      <h3>Preferences & Consents</h3>
+
+      <div class="form-group">
+        <label>Preferred Contact Time:</label>
+        <input type="time" name="contact_time" />
+      </div>
+
+      <div class="form-group">
+        <label>Upload Resume (PDF):</label>
+        <input type="file" name="resume" accept=".pdf" />
+      </div>
+
+      <div class="form-group">
+        <label>Website/Portfolio:</label>
+        <input type="url" name="portfolio" />
+      </div>
+
+      <div class="form-group">
+        <label>Set a Password:</label>
+        <input type="password" name="password" required />
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password:</label>
+        <input type="password" name="confirm_password" required />
+      </div>
+
+      <div class="form-group">
+        <label>Communication Preferences:</label>
+        <label><input type="checkbox" name="updates[]" value="Email" /> Email</label>
+        <label><input type="checkbox" name="updates[]" value="SMS" /> SMS</label>
+        <label><input type="checkbox" name="updates[]" value="Phone Call" /> Phone Call</label>
+      </div>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </div>
+</body>
+</html>
